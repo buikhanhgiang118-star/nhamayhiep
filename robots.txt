@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://buikhanhgiang118-star.github.io/nhamayhiep/sitemap.xml
